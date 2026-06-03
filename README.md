@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Trivora Tools
+
+![Trivora Logo](./public/logo.png)
+
+![Trivora Open Graph Banner](./app/og-image.png)
+
+## Project Overview
+
+Trivora Tools is a modern Next.js utility platform built with a clean app router structure. It provides a suite of browser-first tools focused on productivity, content generation, and developer workflow support.
+
+### Key features
+
+- ✅ Multiple online utilities including URL shortening, QR generation, color palette creation, image compression, JSON formatting, and markdown editing
+- ✅ Fully responsive UI using Next.js 16 App Router and Tailwind CSS support
+- ✅ SEO-aware metadata tools with Open Graph and Twitter preview generation
+- ✅ Client-side interactive utilities with polished motion and modern UX
+- ✅ Contact and privacy pages ready for production
+
+## What’s Included
+
+- `app/` route structure with nested tool pages
+- `components/` reusable layout and navigation components
+- `lib/mongodb.js` database connection helper
+- `app/api/` serverless routes for contact and URL shortening
+- `public/logo.png` brand logo asset
+- `app/og-image.png` Open Graph banner asset for social preview
+
+## Tools and Pages
+
+- `/tools/base64-encoder`
+- `/tools/color-palette`
+- `/tools/image-compressor`
+- `/tools/json-formatter`
+- `/tools/markdown-editor`
+- `/tools/meta-tag-generator`
+- `/tools/password-generator`
+- `/tools/qr-generator`
+- `/tools/unit-converter`
+- `/tools/url-shortener`
+
+Additional static pages:
+
+- `/about`
+- `/contact`
+- `/privacy-policy`
+- `/terms`
+- `/blog`
+
+## Technology Stack
+
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- ESLint
+- MongoDB driver
+- Framer Motion
+- `react-markdown` + `rehype-highlight`
+- `browser-image-compression`
+- `html2canvas`
+- `qr-code-styling`
 
 ## Getting Started
 
-First, run the development server:
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Build for production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Environment and Deployment Notes
 
-To learn more about Next.js, take a look at the following resources:
+- The project is configured as a private Next.js app in `package.json`
+- Server-side email/contact handling uses `@emailjs/browser` and `nodemailer`
+- URL shortener and contact endpoints are implemented under `app/api`
+- To deploy, use Vercel, Netlify, or any Node-compatible hosting provider with Next.js support
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Recommended Repository Assets
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `./public/logo.png` — brand logo used throughout the site
+- `./app/og-image.png` — Open Graph banner used for social sharing and preview cards
 
-## Deploy on Vercel
+## Contribution
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Fork the repository
+2. Create a branch: `git checkout -b feature/your-feature`
+3. Commit your changes: `git commit -m "Add new feature"`
+4. Push to the branch: `git push origin feature/your-feature`
+5. Open a pull request
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+This repository currently does not specify a license. Add one in `package.json` and repository settings if you want to open source it.
